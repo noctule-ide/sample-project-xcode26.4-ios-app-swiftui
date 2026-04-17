@@ -4,10 +4,33 @@
 <dict>
 	<key>SchemeUserState</key>
 	<dict>
+		<key>NoctuleScheme.xcscheme_^#shared#^_</key>
+		<dict>
+			<key>orderHint</key>
+			<integer>1</integer>
+		</dict>
 		<key>noctule-xcode26.4-ios-app-swiftui.xcscheme_^#shared#^_</key>
 		<dict>
 			<key>orderHint</key>
 			<integer>0</integer>
+		</dict>
+	</dict>
+	<key>SuppressBuildableAutocreation</key>
+	<dict>
+		<key>7718B3692F922DD9009E97DC</key>
+		<dict>
+			<key>primary</key>
+			<true/>
+		</dict>
+		<key>7718B3782F922DD9009E97DC</key>
+		<dict>
+			<key>primary</key>
+			<true/>
+		</dict>
+		<key>7718B3822F922DD9009E97DC</key>
+		<dict>
+			<key>primary</key>
+			<true/>
 		</dict>
 	</dict>
 </dict>
